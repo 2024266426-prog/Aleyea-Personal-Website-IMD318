@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site Map &amp; Architecture | Aleyea's Personal Space</title>
+    <link rel="icon" type="image/jpeg" href="images/KTM Ipoh.jpg">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body {
+            background-image: url("images/background purple.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .section-title-green {
+            color: #6b1d45;
+            text-align: center;
+            margin-bottom: 8px;
+        }
+        .search-container {
+            text-align: center;
+            margin: 20px 0 30px 0;
+        }
+        #siteSearch {
+            width: 100%;
+            max-width: 480px;
+            padding: 12px 20px;
+            font-size: 16px;
+            border: 2px solid #8a2858;
+            border-radius: 25px;
+            outline: none;
+            box-shadow: 0 2px 6px rgba(107, 29, 69, 0.12);
+        }
+        #siteSearch:focus {
+            border-color: #4a0e2e;
+            box-shadow: 0 4px 12px rgba(107, 29, 69, 0.22);
+        }
+
+        .tree-wrapper {
+            text-align: center;
+        }
+        .root-node {
+            display: inline-block;
+            background: linear-gradient(135deg, #4a0e2e, #8a2858);
+            color: white;
+            padding: 16px 34px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.15em;
+            box-shadow: 0 4px 12px rgba(74, 14, 46, 0.3);
+            transition: transform 0.3s ease;
+        }
+        .root-node:hover {
+            transform: scale(1.04);
+        }
+
+        .connector-line {
+            width: 3px;
+            height: 28px;
+            background-color: #8a2858;
+            margin: 0 auto;
+        }
+        .horizontal-bar {
+            position: relative;
+            width: 68%;
+            height: 3px;
+            background-color: #8a2858;
+            margin: 0 auto;
+        }
+        .horizontal-bar::before,
+        .horizontal-bar::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            width: 3px;
+            height: 22px;
+            background-color: #8a2858;
+        }
+        .horizontal-bar::before {
+            left: 0;
+        }
+        .horizontal-bar::after {
+            right: 0;
+        }
+        .middle-connector {
+            width: 3px;
+            height: 22px;
+            background-color: #8a2858;
+            margin: 0 auto;
+        }
+
+        .branch-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            text-align: left;
+        }
+        .branch-card {
+            background-color: #fdf8fa;
+            border: 1px solid #ead1dc;
+            border-top: 5px solid #8a2858;
+            border-radius: 8px;
+            padding: 18px;
+            height: 100%;
+            box-shadow: 0 3px 8px rgba(74, 14, 46, 0.06);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .branch-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(74, 14, 46, 0.14);
+        }
+        .branch-title {
+            display: block;
+            font-size: 1.1em;
+            font-weight: bold;
+            color: #6b1d45;
+            text-decoration: none;
+            margin-bottom: 10px;
+            padding-bottom: 6px;
+            border-bottom: 1px dashed #d8b4c4;
+        }
+        .branch-title:hover {
+            text-decoration: underline;
+        }
+        .branch-sublist {
+            list-style-type: "▸ ";
+            padding-left: 18px;
+            font-size: 0.92em;
+            line-height: 1.75;
+            color: #4a3b42;
+        }
+
+        @media (max-width: 850px) {
+            .branch-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .horizontal-bar, .middle-connector {
+                display: none;
+            }
+            .connector-line {
+                margin-bottom: 15px;
+            }
+        }
+        @media (max-width: 580px) {
+            .branch-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* High Contrast / Dark Mode */
+        body.dark-mode .section-title-green {
+            color: #f48fb1 !important;
+        }
+        body.dark-mode .root-node {
+            background: #ffd54f !important;
+            color: #000000 !important;
+            box-shadow: none !important;
+        }
+        body.dark-mode .connector-line,
+        body.dark-mode .horizontal-bar,
+        body.dark-mode .horizontal-bar::before,
+        body.dark-mode .horizontal-bar::after,
+        body.dark-mode .middle-connector {
+            background-color: #f48fb1 !important;
+        }
+        body.dark-mode .branch-card {
+            background-color: #262626 !important;
+            border-color: #444 !important;
+            border-top: 5px solid #f48fb1 !important;
+        }
+        body.dark-mode .branch-title {
+            color: #f48fb1 !important;
+            border-bottom-color: #555 !important;
+        }
+        body.dark-mode .branch-sublist {
+            color: #f5f5f5 !important;
+        }
+    </style>
+</head>
+<body id="top">
+
+    <div class="top-bar">
+        <div id="clock">Loading clock...</div>
+        <div class="accessibility-tools">
+            <span>Accessibility:</span>
+            <button onclick="changeFontSize(2)">A+</button>
+            <button onclick="changeFontSize(-2)">A-</button>
+            <button onclick="toggleDarkMode()">High Contrast</button>
+        </div>
+    </div>
+
+    <header>
+        <h1>EXPLORE THE SITE</h1>
+        <p>Lost? Here’s a quick overview of everything inside Aleyea’s Personal Space.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="biodata.html">Biodata</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="family.html">Family</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="sitemap.html" class="active">Site Map</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+
+        <section class="card">
+            <h2 class="section-title-green">Interactive Site Structure</h2>
+            <p style="text-align: center; color: #64748b;">Click any section below to jump directly to the page, or filter using the search bar.</p>
+
+            <div class="search-container">
+                <input type="text" id="siteSearch" onkeyup="filterSiteMap()" placeholder="🔍 Search topic (e.g., Song, SPM, Parents, Video)...">
+            </div>
+
+            <div class="tree-wrapper">
+                <a href="index.html" class="root-node">🏠 HOME PAGE</a>
+                
+                <div class="connector-line"></div>
+                <div class="horizontal-bar"></div>
+                <div class="middle-connector"></div>
+
+                <div class="branch-grid">
+
+                    <div class="branch-card">
+                        <a href="biodata.html" class="branch-title">👤 1. Biodata</a>
+                        <ul class="branch-sublist">
+                            <li>Personal Details &amp; Contact</li>
+                            <li>Hobbies &amp; Top 3 Favourites</li>
+                            <li>Interactive Hometown Image Map</li>
+                            <li>Comfort Song Audio Player</li>
+                        </ul>
+                    </div>
+
+                    <div class="branch-card">
+                        <a href="experience.html" class="branch-title">💼 2. Experience </a>
+                        <ul class="branch-sublist">
+                            <li>Work &amp; Practical History</li>
+                            <li>UiTM Co-Curricular Leadership</li>
+                            <li>Technical &amp; Soft Skill Bars</li>
+                        </ul>
+                    </div>
+
+                    <div class="branch-card">
+                        <a href="education.html" class="branch-title">🎓 3. Education</a>
+                        <ul class="branch-sublist">
+                            <li>UiTM Diploma Timeline</li>
+                            <li>Secondary (SPM) &amp; Primary School</li>
+                            <li>Favourite UiTM Courses</li>
+                        </ul>
+                    </div>
+
+                    <div class="branch-card">
+                        <a href="family.html" class="branch-title">👨‍👩‍👧‍👦 4. Family </a>
+                        <ul class="branch-sublist">
+                            <li>The Bahriman Family Portrait</li>
+                            <li>Beloved Parents (Father &amp; Mother)</li>
+                            <li>Siblings Showcase</li>
+                        </ul>
+                    </div>
+
+                    <div class="branch-card">
+                        <a href="gallery.html" class="branch-title">📸 5. Gallery </a>
+                        <ul class="branch-sublist">
+                            <li>Clickable Photo Thumbnails</li>
+                            <li>Campus &amp; Friends Memories</li>
+                            <li>Highlight Video Clip</li>
+                        </ul>
+                    </div>
+
+                    <div class="branch-card">
+                        <a href="sitemap.html" class="branch-title">🗺️ 6. Site Map</a>
+                        <ul class="branch-sublist">
+                            <li>Visual Hierarchical Tree</li>
+                            <li>Instant Keyword Filter</li>
+                            <li>Accessibility &amp; Support Info</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p><strong>&copy; 2026 SITI ALEYEA NAI LINA | UiTM Student ID: 2024****** | Class: JSI1105A</strong></p>
+        <p>This website is created for educational purposes (IMD318 Individual Project). Best viewed in Google Chrome (1920x1080).</p>
+        <p>Date Created: 4 November 2026 | Last Updated: 15 November 2026 | Data Collected: November 2026</p>
+        <p>Need screen reader support? Download <a href="https://www.nvaccess.org/" target="_blank">NVDA Screen Reader</a>.</p>
+        <a href="#top" class="back-to-top">&#8593; Back to Top</a>
+    </footer>
+
+    <script>
+        function updateClock() {
+            const now = new Date();
+            document.getElementById('clock').innerText = "🕒 " + now.toLocaleString('en-MY');
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+
+        let currentSize = 16;
+        function changeFontSize(step) {
+            currentSize += step;
+            if (currentSize >= 12 && currentSize <= 24) {
+                document.body.style.fontSize = currentSize + "px";
+            }
+        }
+
+        if (localStorage.getItem("highContrast") === "true") {
+            document.body.classList.add("dark-mode");
+        }
+
+        function toggleDarkMode() {
+            document.body.classList.toggle("dark-mode");
+            const isDark = document.body.classList.contains("dark-mode");
+            localStorage.setItem("highContrast", isDark);
+        }
+
+        function filterSiteMap() {
+            const input = document.getElementById('siteSearch').value.toLowerCase();
+            const cards = document.getElementsByClassName('branch-card');
+            for (let i = 0; i < cards.length; i++) {
+                const text = cards[i].innerText.toLowerCase();
+                cards[i].style.display = text.includes(input) ? "" : "none";
+            }
+        }
+    </script>
+
+</body>
+</html>

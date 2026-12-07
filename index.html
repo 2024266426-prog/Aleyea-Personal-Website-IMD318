@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Aleyea's Personal Space</title>
+    <link rel="icon" type="image/jpeg" href="images/sleeping angel.jpg">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body {
+            background-image: url("images/background merah.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .editorial-grid {
+            display: grid;
+            grid-template-columns: 1.35fr 95px 1.15fr;
+            gap: 28px;
+            align-items: stretch;
+            padding: 0 35px; 
+            overflow: hidden;
+        }
+
+        .collage-left {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            padding: 35px 0;
+        }
+        .collage-left .hero-img {
+            width: 100%;
+            height: 290px;
+            object-fit: cover;
+            object-position: center 20%;
+            border-radius: 6px;
+            display: block;
+        }
+        .collage-sub-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            flex: 1;
+        }
+        .sub-left-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+        .sub-left-stack .sub-small {
+            width: 100%;
+            height: 135px;
+            object-fit: cover;
+            border-radius: 6px;
+            display: block;
+        }
+        .quote-mini-card {
+            background: #f4f6f7;
+            color: #2c3e50;
+            padding: 14px;
+            border-left: 4px solid #81326c;
+            border-radius: 6px;
+            font-size: 0.85em;
+            line-height: 1.5;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .collage-sub-row .sub-tall {
+            width: 100%;
+            height: 100%;
+            min-height: 240px;
+            object-fit: cover;
+            border-radius: 6px;
+            display: block;
+        }
+
+        .collage-middle {
+            width: 100%;
+            height: 100%;
+            min-height: 580px;
+            background-image: url('images/lace BR.png');
+            background-repeat: repeat-y;
+            background-position: center top;
+            background-size: 100% auto;
+        }
+
+        .editorial-text {
+            text-align: left;
+            padding: 35px 0 35px 6px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .editorial-label {
+            font-size: 0.85em;
+            color: #666;
+            letter-spacing: 0.5px;
+            margin-bottom: 4px;
+            display: block;
+        }
+        .editorial-text h2 {
+            font-size: 1.55em;
+            color: #111;
+            line-height: 1.3;
+            margin-bottom: 14px;
+        }
+        .editorial-text p {
+            font-size: 0.94em;
+            line-height: 1.7;
+            color: #333;
+            margin-bottom: 14px;
+        }
+        .highlight-pink {
+            color: #dc3398;
+            font-weight: bold;
+        }
+
+        .quick-explore {
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px solid #e0e0e0;
+        }
+        .quick-explore span {
+            display: block;
+            font-size: 0.85em;
+            font-weight: bold;
+            color: #555;
+            margin-bottom: 10px;
+        }
+        .explore-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .explore-links a {
+            text-decoration: none;
+            background: #81326c;
+            color: #fff;
+            padding: 7px 14px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            transition: background 0.2s;
+        }
+        .explore-links a:hover {
+            background: #6c013c;
+        }
+
+        body.dark-mode .editorial-label {
+            color: #cccccc !important;
+        }
+        body.dark-mode .highlight-pink {
+            color: #ff79c6 !important;
+        }
+        body.dark-mode .quick-explore {
+            border-top-color: #444 !important;
+        }
+
+        @media (max-width: 900px) {
+            .editorial-grid {
+                grid-template-columns: 1fr;
+                padding: 25px;
+            }
+            .collage-left, .editorial-text {
+                padding: 0;
+            }
+            .collage-middle {
+                min-height: 80px;
+                height: 80px;
+            }
+        }
+    </style>
+</head>
+<body id="top">
+
+    <div class="top-bar">
+        <div id="clock">Loading clock...</div>
+        <div class="accessibility-tools">
+            <span>Accessibility:</span>
+            <button onclick="changeFontSize(2)">A+</button>
+            <button onclick="changeFontSize(-2)">A-</button>
+            <button onclick="toggleDarkMode()">High Contrast</button>
+        </div>
+    </div>
+
+    <header>
+        <h1>WELCOME TO MY PERSONAL SPACE</h1>
+        <p>IMD318: Introduction to Web Content Management &amp; Design</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="biodata.html">Biodata</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="family.html">Family</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="sitemap.html">Site Map</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <section class="card editorial-grid">
+            
+            <div class="collage-left">
+                <img src="images/icecream.jpg" alt="Aleyea Main Portrait" class="hero-img">
+                
+                <div class="collage-sub-row">
+                    <div class="sub-left-stack">
+                        <img src="images/picture3.jpg" alt="Aesthetic Snapshot 1" class="sub-small">
+                        <div class="quote-mini-card">
+                            <em>"For some, a prologue,<br>For some, an epilogue."</em>
+                            <strong style="margin-top: 6px; font-size: 0.9em;">— BULGAKOV</strong>
+                        </div>
+                    </div>
+                    <img src="images/aleyea picture.jpg" alt="Aesthetic Snapshot 2" class="sub-tall">
+                </div>
+            </div>
+
+            <div class="collage-middle" aria-label="Decorative Lace Divider"></div>
+
+            <div class="editorial-text">
+                <div>
+                    <span class="editorial-label"> • Hello everyone! • </span>
+                    <h2>Familiarity breeds affection, so please get to know me first.</h2>
+
+                    <p>
+                        Affectionately known as <span class="highlight-pink"><em>Aleyea</em></span>. Welcome to my personal website! 
+                        I'm so glad you're here. I am currently in my final semester pursuing a Diploma in Information Management 
+                        at <abbr title="Universiti Teknologi MARA"><strong>UiTM Segamat</strong></abbr>, wrapping up my studies and getting 
+                        ready for the next exciting chapter.
+                    </p>
+
+                    <p>
+                        This website was specially created for my <u>IMD318: Introduction to Web Content Management and Design</u> 
+                        individual assignment. Feel free to use the menu above to explore my little space, from my hobbies and 
+                        family to my experiences and favorite memories!
+                    </p>
+                </div>
+
+                <div class="quick-explore">
+                    <span>Start Exploring:</span>
+                    <div class="explore-links">
+                        <a href="biodata.html">About Me &rarr;</a>
+                        <a href="experience.html">Experience &rarr;</a>
+                        <a href="gallery.html">Gallery &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p><strong>&copy; 2026 SITI ALEYEA NAI LINA | UiTM Student ID: 2024****** | Class: JSI1105A</strong></p>
+        <p>This website is created for educational purposes (IMD318 Individual Project). Best viewed in Google Chrome (1920x1080).</p>
+        <p>Date Created: 4 November 2026 | Last Updated: 14 November 2026 | Data Collected: November 2026</p>
+        <p>Need screen reader support? Download <a href="https://www.nvaccess.org/" target="_blank">NVDA Screen Reader</a>.</p>
+        <a href="#top" class="back-to-top">&#8593; Back to Top</a>
+    </footer>
+
+    <script>
+        function updateClock() {
+            const now = new Date();
+            document.getElementById('clock').innerText = "🕒 " + now.toLocaleString('en-MY');
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+
+        let currentSize = 16;
+        function changeFontSize(step) {
+            currentSize += step;
+            if (currentSize >= 12 && currentSize <= 24) {
+                document.body.style.fontSize = currentSize + "px";
+            }
+        }
+
+        if (localStorage.getItem("highContrast") === "true") {
+            document.body.classList.add("dark-mode");
+        }
+
+        function toggleDarkMode() {
+            document.body.classList.toggle("dark-mode");
+            const isDark = document.body.classList.contains("dark-mode");
+            localStorage.setItem("highContrast", isDark);
+        }
+    </script>
+
+</body>
+</html>

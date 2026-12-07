@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Aleyea's Personal Space</title>
+    <link rel="icon" type="image/jpeg" href="images/aleyea in maroon.jpg">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body {
+            background-image: url("images/maroon bakground.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+    
+        .bio-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        .bio-table td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        .bio-label {
+            font-weight: bold;
+            width: 35%;
+            color: #450136;
+        }
+        .section-title-purple {
+            color: #450136;
+            border-bottom: 2px solid #86077b;
+            padding-bottom: 8px;
+        }
+        .section-title-dark {
+            color: #450136;
+            margin-bottom: 10px;
+        }
+        .section-title-green {
+            color: #450136;
+            margin-bottom: 10px;
+        }
+        .map-img {
+            width: 500px;
+            max-width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 3px solid #333;
+        }
+        ul.custom-hobbies {
+            list-style-type: "☁︎ ˚⋆ ";
+            padding-left: 25px;
+            line-height: 2;
+        }
+        ol.custom-top3 {
+            padding-left: 25px;
+            line-height: 2;
+        }
+        .two-columns {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .col-box {
+            flex: 1;
+            min-width: 280px;
+        }
+    </style>
+</head>
+<body id="top">
+
+    <div class="top-bar">
+        <div id="clock">Loading clock...</div>
+        <div class="accessibility-tools">
+            <span>Accessibility:</span>
+            <button onclick="changeFontSize(2)">A+</button>
+            <button onclick="changeFontSize(-2)">A-</button>
+            <button onclick="toggleDarkMode()" id="contrast-btn">High Contrast</button>
+        </div>
+    </div>
+
+    <header>
+        <h1>ABOUT ME &amp; BIODATA</h1>
+        <p>My life in a nutshell - favorites, hobbies, and everything in between.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="biodata.html" class="active">Biodata</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="family.html">Family</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="sitemap.html">Site Map</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+
+        <section class="card" style="text-align: center;">
+            <h3 class="section-title-dark">My Comfort Song 🎵</h3>
+            <p style="margin-bottom: 15px;">Press play to listen to my current favourite vibe while browsing:</p>
+            <p style="margin-bottom: 15px;"><i>Kasih Tercipta</i> by Faizal Tahir</p>
+            <audio controls>
+                <source src="media/Kasih Tercipta.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+        </section>
+        
+        <section class="card">
+            <h2 class="section-title-purple">Personal Details</h2>
+            <table class="bio-table">
+                <tr>
+                    <td class="bio-label">Full Name</td>
+                    <td>: Siti Aleyea Nai Lina </td>
+                </tr>
+                <tr>
+                    <td class="bio-label">Nickname</td>
+                    <td>: leyea</td>
+                </tr>
+                <tr>
+                    <td class="bio-label">Age</td>
+                    <td>: 20 Years Old</td>
+                </tr>
+                <tr>
+                    <td class="bio-label">Date of Birth</td>
+                    <td>: **<sup>th</sup> May 2006</td>
+                </tr>
+                <tr>
+                    <td class="bio-label">Place of Birth</td>
+                    <td>: Hospital Segamat</td>
+                </tr>
+                <tr>
+                    <td class="bio-label">Hometown</td>
+                    <td>: Segamat, Johor</td>
+                </tr>
+                <tr>
+                    <td class="bio-label">Email Address</td>
+                    <td>: <a href="mailto:ctaleyea15@gmail.com">ctaleyea15@gmail.com</a></td>
+                </tr>
+                <tr>
+                    <td class="bio-label">Ambition</td>
+                    <td>: Information Governance Officer within a large multinational corporation (MNC)</td>
+                </tr>
+            </table>
+        </section>
+
+        <div class="two-columns">
+            <section class="card col-box">
+                <h3 class="section-title-dark">Favourite Things To Do When I Get Chances</h3>
+                <ul class="custom-hobbies">
+                    <li>Reading captivating novels &amp; getting lost in a good storyline</li>
+                    <li>Taking peaceful late-night drives with my favorite playlist on</li>
+                    <li>Food hunting for viral spots, street food, and unique cafes</li>
+                    <li>Traveling and going on short getaways whenever I get the chance</li>
+                </ul>
+            </section>
+
+            <section class="card col-box">
+                <h3 class="section-title-dark">My Top 3 Favourite Things</h3>
+                <ol class="custom-top3">
+                    <li><b>Favourite Food:</b> Iced Spanish Latte &amp; Ayam Cili Santan</li>
+                    <li><b>Favourite Movie/Series:</b> Detective Conan and The Legend of Female General</li>
+                    <li><b>Dream Travel Destination:</b> Interlaken, Switzerland</li>
+                </ol>
+            </section>
+        </div>
+
+        <section class="card" style="text-align: center;">
+            <h2 class="section-title-green">Where Life Happens</h2>
+            <p style="margin-bottom: 15px;"><i>Psst! Click on the left or right side of the image below to take a closer look at my hometown and my university!</i></p>
+            
+            <img src="images/segamat.uitm.webp" alt="My Hometown Map" usemap="#hometownmap" class="map-img">
+
+            <map name="hometownmap">
+                <area shape="rect" coords="0,0,250,250" alt="My Hometown" href="https://tourism.johor.gov.my/segamat-2/" target="_blank" title="Explore Segamat & My Hometown">
+                <area shape="rect" coords="250,0,500,250" alt="UiTM Official" href="https://www.uitm.edu.my/" target="_blank" title="Visit UiTM Official Website">
+            </map>
+        </section>
+
+    </main>
+
+    <footer>
+        <p><strong>&copy; 2026 SITI ALEYEA NAI LINA | UiTM Student ID: 2024****** | Class: JSI1105A</strong></p>
+        <p>This website is created for educational purposes (IMD318 Individual Project). Best viewed in Google Chrome (1920x1080).</p>
+        <p>Date Created: 4 November 2026 | Last Updated: 15 November 2026 | Data Collected: November 2026</p>
+        <p>Need screen reader support? Download <a href="https://www.nvaccess.org/" target="_blank">NVDA Screen Reader</a>.</p>
+        <a href="#top" class="back-to-top">&#8593; Back to Top</a>
+    </footer>
+
+    <script>
+        function updateClock() {
+            const now = new Date();
+            document.getElementById('clock').innerText = "🕒 " + now.toLocaleString('en-MY');
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+
+        let currentSize = 16;
+        function changeFontSize(step) {
+            currentSize += step;
+            if (currentSize >= 12 && currentSize <= 24) {
+                document.body.style.fontSize = currentSize + "px";
+            }
+        }
+
+        if (localStorage.getItem("highContrast") === "true") {
+            document.body.classList.add("dark-mode");
+        }
+
+        function toggleDarkMode() {
+            document.body.classList.toggle("dark-mode");
+            const isDark = document.body.classList.contains("dark-mode");
+            localStorage.setItem("highContrast", isDark);
+        }
+    </script>
+
+</body>
+</html>

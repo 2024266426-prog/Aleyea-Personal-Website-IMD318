@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Journey  &amp; Skills | Aleyea's Personal Space</title>
+    <link rel="icon" type="image/jpeg" href="images/good people at MPS.jpg">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body {
+            background-image: url("images/lace background.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .container {
+            max-width: 1320px !important;
+            width: 94% !important;
+            margin: 30px auto !important;
+        }
+
+        .section-title-green {
+            color: #450136;
+            border-bottom: 2px solid #aa0489;
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+        }
+        .exp-item {
+            border-left: 4px solid #aa0489;
+            padding-left: 20px;
+            margin-bottom: 25px;
+            position: relative;
+        }
+        .exp-date {
+            display: inline-block;
+            background-color: #50213d;
+            color: rgb(255, 255, 255);
+            font-size: 0.85em;
+            padding: 3px 10px;
+            border-radius: 12px;
+            margin-bottom: 8px;
+        }
+        .exp-item h3 {
+            color: #750032;
+            margin-bottom: 4px;
+        }
+        .exp-role {
+            font-size: 1em;
+            color: #780147;
+            margin-bottom: 4px;
+        }
+        .exp-place {
+            font-weight: bold;
+            color: #000000;
+            margin-bottom: 8px;
+        }
+        .exp-item ul {
+            padding-left: 20px;
+            line-height: 1.7;
+        }
+        .skill-box {
+            margin-bottom: 15px;
+        }
+        .skill-bar-bg {
+            width: 100%;
+            background-color: #e0e0e0;
+            border-radius: 20px;
+            overflow: hidden;
+            height: 22px;
+            margin-top: 5px;
+        }
+        .skill-fill {
+            height: 100%;
+            background-color: #540016;
+            color: white;
+            text-align: right;
+            padding-right: 10px;
+            font-size: 0.85em;
+            line-height: 22px;
+            font-weight: bold;
+        }
+
+        body.dark-mode .section-title-green {
+            color: #e1b121 !important;
+            border-bottom: 2px solid #e1b121 !important;
+        }
+        body.dark-mode .exp-item {
+            border-left-color: #e1b121 !important;
+        }
+        body.dark-mode .exp-date {
+            background-color: #0f172a !important;
+            color: #ffd54f !important;
+            border: 1px solid #ffd54f;
+        }
+        body.dark-mode .skill-bar-bg {
+            background-color: #343232 !important;
+        }
+        body.dark-mode .skill-fill {
+            background-color: #e1b121 !important;
+            color: #ffffff !important;
+        }
+    </style>
+</head>
+<body id="top">
+
+    <div class="top-bar">
+        <div id="clock">Loading clock...</div>
+        <div class="accessibility-tools">
+            <span>Accessibility:</span>
+            <button onclick="changeFontSize(2)">A+</button>
+            <button onclick="changeFontSize(-2)">A-</button>
+            <button onclick="toggleDarkMode()">High Contrast</button>
+        </div>
+    </div>
+
+    <header>
+        <h1>THINGS I'VE DONE &amp; LEARNED</h1>
+        <p>From practical training and part-time gigs to leadership roles and personal skills.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="biodata.html">Biodata</a></li>
+            <li><a href="experience.html" class="active">Experience</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="family.html">Family</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="sitemap.html">Site Map</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+
+        <section class="card">
+            <h2 class="section-title-green">Work &amp; Practical Experience</h2>
+
+            <div class="exp-item">
+                <span class="exp-date">27 July 2026 – 18 September 2026</span>
+                <h3>Industrial Training</h3>
+                <p class="exp-place">Majlis Perbandaran Segamat</p>
+                <ul>
+                    <li>Document and Records Management – Organized, filed, and maintained official documents and employee records.</li>
+                    <li>Administrative and Recruitment Support – Assisted with daily office operations, job applications, candidate interviews, and data management using HRMIS 2.0 and Microsoft Access.</li>
+                    <li>Departmental Activities and Projects – Designed official materials, supported meetings and events, and participated in departmental programs.</li>
+                </ul>
+            </div>
+
+            <div class="exp-item">
+                <span class="exp-date">During Semester Breaks</span>
+                <h3>Part-Time Babysitter</h3>
+                <p class="exp-place">Client's Residence</p>
+                <ul>
+                    <li>Supervised and cared for young children safely at the client’s home.</li>
+                    <li>Engaged children in fun, educational play and reading activities.</li>
+                    <li>Maintained a clean, safe, and organized play area throughout the day.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2 class="section-title-green">Co-Curricular &amp; Leadership Roles</h2>
+
+            <div class="exp-item">
+                <span class="exp-date">Preparation &amp; Execution, Nov 2026</span>
+                <h3>SULAM: Karnival Komuniti Kempen Internet Selamat 2026 (in collaboration with MCMC)</h3>
+                <h4 class="exp-role">Protocol &amp; Exhibition Bureau</h4>
+                <p class="exp-place">Class JSI1105A, UiTM Segamat</p>
+                <ul>
+                    <li>Led the Protocol and Exhibition Bureau for Class JSI1105A throughout weeks of event preparation and execution.</li>
+                    <li>Planned, organized, and managed exhibition booths to ensure smooth visitor engagement during the community carnival.</li>
+                </ul>
+            </div>
+
+            <div class="exp-item">
+                <span class="exp-date">May 2025</span>
+                <h3>Community Program Volunteers</h3>
+                <p class="exp-place">Masjid Gemereh, Segamat</p>
+                <p>Collaborated with a team from the community to organize community outreach activities aimed at cleaning up the mosque area.</p>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2 class="section-title-green">My Key Skills</h2>
+
+            <div class="skill-box">
+                <p><b>HTML5 &amp; CSS3 Web Design</b></p>
+                <div class="skill-bar-bg">
+                    <div class="skill-fill" style="width: 83%;">83%</div>
+                </div>
+            </div>
+
+            <div class="skill-box">
+                <p><b>Microsoft Office (Word, Excel, PowerPoint)</b></p>
+                <div class="skill-bar-bg">
+                    <div class="skill-fill" style="width: 94%;">94%</div>
+                </div>
+            </div>
+
+            <div class="skill-box">
+                <p><b>Canva &amp; Content Creation</b></p>
+                <div class="skill-bar-bg">
+                    <div class="skill-fill" style="width: 95%;">95%</div>
+                </div>
+            </div>
+
+            <div class="skill-box">
+                <p><b>Communication &amp; Teamwork</b></p>
+                <div class="skill-bar-bg">
+                    <div class="skill-fill" style="width: 95%;">95%</div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p><strong>&copy; 2026 SITI ALEYEA NAI LINA | UiTM Student ID: 2024****** | Class: JSI1105A</strong></p>
+        <p>This website is created for educational purposes (IMD318 Individual Project). Best viewed in Google Chrome (1920x1080).</p>
+        <p>Date Created: 4 November 2026 | Last Updated: 15 November 2026 | Data Collected: November 2026</p>
+        <p>Need screen reader support? Download <a href="https://www.nvaccess.org/" target="_blank">NVDA Screen Reader</a>.</p>
+        <a href="#top" class="back-to-top">&#8593; Back to Top</a>
+    </footer>
+
+    <script>
+        function updateClock() {
+            const now = new Date();
+            document.getElementById('clock').innerText = "🕒 " + now.toLocaleString('en-MY');
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+
+        let currentSize = 16;
+        function changeFontSize(step) {
+            currentSize += step;
+            if (currentSize >= 12 && currentSize <= 24) {
+                document.body.style.fontSize = currentSize + "px";
+            }
+        }
+
+        if (localStorage.getItem("highContrast") === "true") {
+            document.body.classList.add("dark-mode");
+        }
+
+        function toggleDarkMode() {
+            document.body.classList.toggle("dark-mode");
+            const isDark = document.body.classList.contains("dark-mode");
+            localStorage.setItem("highContrast", isDark);
+        }
+    </script>
+
+</body>
+</html>
