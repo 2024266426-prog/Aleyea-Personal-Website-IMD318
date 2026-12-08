@@ -245,3 +245,18 @@ body.dark-mode table td,
 body.dark-mode table th {
     border-color: #555 !important;
 }
+
+nav.bottom-nav {
+    position: static;
+    margin-top: 30px;
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+nav.bottom-nav ul {
+    margin-bottom: 0 !important;
+}
+
+footer {
+    margin-top: 0 !important;
+}
